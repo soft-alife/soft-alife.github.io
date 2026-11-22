@@ -282,6 +282,7 @@ function journalItems(index: "sci" | "scopus" | "kci") {
         ...(j.authorRole
           ? [{ label: roleLabels[j.authorRole], className: roleBadgeColors[j.authorRole] }]
           : []),
+        ...j.tags.map((t) => ({ label: t, className: badgeColors.gray })),
         ...(j.note ? [{ label: j.note, className: badgeStyles.note }] : []),
       ],
       title: j.title,
@@ -305,6 +306,7 @@ function conferenceItems(tier: "top" | "international" | "domestic") {
         ...(c.authorRole
           ? [{ label: roleLabels[c.authorRole], className: roleBadgeColors[c.authorRole] }]
           : []),
+        ...c.tags.map((t) => ({ label: t, className: badgeColors.gray })),
         ...(c.note ? [{ label: c.note, className: badgeStyles.note }] : []),
       ],
       title: c.title,

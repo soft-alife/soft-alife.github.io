@@ -736,6 +736,13 @@ conferences:
     authorRole: "corresponding"
     url: "https://aicomps2025.conferenceservice.jp/"
 
+  - title: "Graph Neural Network with Type-Weighted Boundary Particles for Stabilizing Autoregressive Rollouts of Fluid-Rigid Interaction Simulation"
+    venue: "The International Conference on Artificial Intelligence and Computing Systems (AICompS 2026)"
+    date: "2026.12"
+    tier: "international"
+    authorRole: "corresponding"
+    tags: ["AI최고급신진연구자지원"]
+
   # ----- 국내학술대회 -----
   - title: "음색 기반 뇌파측정 및 분석기법 개발"
     venue: "2010 한국지능시스템학회 춘계학술대회"
@@ -1291,6 +1298,13 @@ conferences:
     tier: "domestic"
     authorRole: "corresponding"
     url: "https://kiis.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20260301"
+
+  - title: "선박 항적 예측을 위한 사전 지도 기반 Decoupled-Query Transformer"
+    venue: "2026 한국지능시스템학회 추계학술대회"
+    date: "2026.11"
+    tier: "domestic"
+    authorRole: "corresponding"
+    tags: ["AI최고급신진연구자지원", "해양수산융합전문인력양성"]
 
 patents:
   - title: "스캔기능이 되는 디스플레이"

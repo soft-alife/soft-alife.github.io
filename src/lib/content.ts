@@ -137,6 +137,7 @@ export const ProfessorJournalSchema = z.object({
   quartile: z.string().default(""), // e.g. "Q2", "Q1 (상위 4.3%)"
   authorRole: ProfessorAuthorRole,
   note: z.string().default(""), // e.g. "표지논문 선정"
+  tags: z.array(z.string()).default([]), // 회색 배지 (예: 사사 과제명)
   doi: z.string().default(""), // e.g. "10.3390/electronics10101158" — 있으면 카드 클릭 시 이동
   url: z.string().default(""), // 지정 시 doi보다 우선하는 원문 링크 (예: ResearchGate)
 });
@@ -150,6 +151,7 @@ export const ProfessorConferenceSchema = z.object({
   tier: z.enum(["top", "international", "domestic"]),
   authorRole: ProfessorAuthorRole,
   note: z.string().default(""), // e.g. "우수논문상", "Keynote 강연"
+  tags: z.array(z.string()).default([]), // 회색 배지 (예: 사사 과제명)
   doi: z.string().default(""), // 있으면 카드 클릭 시 이동
   url: z.string().default(""), // 지정 시 doi보다 우선하는 원문 링크
 });
