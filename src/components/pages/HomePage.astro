@@ -127,8 +127,13 @@ const bannerSlides = site.banners
   }));
 
 // Fetch content collections
+// 고정(pinned) 기사를 먼저, 그다음 최신순
 const newsItems = (await getCollection("news"))
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .sort(
+    (a, b) =>
+      Number(b.data.pinned) - Number(a.data.pinned) ||
+      b.data.date.valueOf() - a.data.date.valueOf(),
+  )
   .slice(0, 3)
   .map((e) => ({
     title: e.data.title,

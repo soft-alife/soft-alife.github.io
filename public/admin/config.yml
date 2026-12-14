@@ -30,6 +30,7 @@ collections:
       - { label: "언론사/출처 (직접 쓴 글이면 비움)", name: source, widget: string, required: false, default: "" }
       - { label: "외부 기사 링크 (직접 쓴 글이면 비움)", name: link, widget: string, required: false, default: "" }
       - { label: "한 줄 요약", name: summary, widget: string, required: false, default: "" }
+      - { label: "홈 News 맨 위 고정", name: pinned, widget: boolean, required: false, default: false }
       - { label: "본문 (직접 쓴 글일 때 작성)", name: body, widget: markdown, required: false }
 
   - name: notices

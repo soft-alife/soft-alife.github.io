@@ -35,6 +35,7 @@ const news = defineCollection({
     source: z.string().optional().default(""), // 언론사/출처 (직접 쓴 글이면 "")
     link: z.string().optional().default(""), // 외부 기사 원문 URL (직접 쓴 글이면 "")
     summary: z.string().optional().default(""),
+    pinned: z.boolean().optional().default(false), // 홈 News 섹션 맨 위 고정
   }),
 });
 
