@@ -5,6 +5,17 @@
 # status: "ongoing" (진행중) | "completed" (완료)
 
 projects:
+  - title: "그래디언트 부스팅 기반 AI 주문 예측 시스템 개발"
+    titleEn: ""
+    status: "completed"
+    period: "2026.08 - 2026.11"
+    funding: "한국산업기술진흥원(KIAT)"
+    ministry: "산업통상부"
+    role: "연구책임자"
+    pi: "박승민"
+    keywords: ["그래디언트 부스팅", "AI 주문 예측"]
+    description: "산학융합R&D프로그램"
+
   - title: "AI 최고급 신진연구자 지원사업"
     titleEn: ""
     status: "ongoing"

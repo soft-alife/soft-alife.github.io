@@ -29,7 +29,10 @@ const dict = {
 } as const;
 
 const T = dict[lang];
-const projects = loadProjects();
+// 진행중 과제를 항상 맨 위에 (같은 상태끼리는 yaml 순서 유지)
+const projects = [...loadProjects()].sort((a, b) =>
+  a.status === b.status ? 0 : a.status === "ongoing" ? -1 : 1,
+);
 ---
 
 <BaseLayout
