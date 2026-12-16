@@ -10,9 +10,9 @@ pinned: true
 ## 기준과 출처
 
 - **학술대회 등급**: 한국정보과학회 2024년 우수학술대회 (개편)목록 — 최우수 73개, 우수 143개, 총 216개
-- **BK21 인정IF**: BK21 플러스 사업 CS 분야 우수국제학술대회 목록 (2018.3, 인정IF 1~4점. Short 논문 1점 차감, Spotlight 2점 차감, 워크숍·포스터 미부여. 2018년 이후 공식 개정판이 없어 참고용)
+- **BK21플러스 IF**: BK21 플러스 사업 CS 분야 우수국제학술대회 목록 (2018.3, 인정IF 1~4점. Short 논문 1점 차감, Spotlight 2점 차감, 워크숍·포스터 미부여. 2018년 이후 공식 개정판이 없어 참고용)
 - **학술대회 마감일**: [ccfddl (ccf-deadlines)](https://ccfddl.com/) 공개 데이터 (2026-12-14 수집). 작성 시점 기준 다음 마감일을 보여주고, 다음 일정이 아직 공지되지 않은 학회는 가장 최근 마감일에 "(마감)"을 붙여 표시. 시간대(AoE/UTC 등)는 학회마다 다르므로 투고 전 공식 홈페이지에서 확인 필요
-- **학회 Accept율**: 공개 집계(lixin4ever·OpenAccept·Paper Copilot)와 ACM Digital Library 공시값 중 가장 최근 연도 값
+- **학회 Accept Rate**: 공개 집계(lixin4ever·OpenAccept·Paper Copilot)와 ACM Digital Library 공시값 중 가장 최근 연도 값
 - 표의 **"−"는 위 출처들에서 확인할 수 없는 값**입니다
 
 ## Q1 저널·게재율 확인 사이트
@@ -30,7 +30,7 @@ pinned: true
 
 ## 탑티어 학술대회 (한국정보과학회 2024 전체 목록)
 
-약칭을 클릭하면 해당 학회 공식 사이트로 이동합니다 (마감일 기준 연도의 홈페이지). 약칭·학회명·분야·등급 어느 것으로든 검색할 수 있습니다. BK21 인정IF가 "−"인 곳은 2018년 BK21 목록에 없는 학술대회입니다. 초록·논문 마감일은 ccfddl 기준 작성 시점(2026-12-14) 이후 다음 마감일이며, "(마감)"은 다음 일정이 아직 공지되지 않아 가장 최근 마감일을 보여주는 것입니다. Accept율은 아래 출처들 중 **가장 최근 연도의 값**이며, 괄호 안이 해당 연도와 출처입니다 — 출처 표시가 없으면 [Conference-Acceptance-Rate](https://github.com/lixin4ever/Conference-Acceptance-Rate) 공개 집계(장편 Long 논문 기준), "OA"는 [OpenAccept](https://openaccept.org/) 공개 집계, "PC"는 [Paper Copilot](https://papercopilot.com/) 공개 집계, "ACM"은 [ACM Digital Library](https://dl.acm.org/)가 proceedings에 공시한 값("누적"은 전 연도 합산)입니다. 공개 집계는 각 학회의 공식 발표(개회사·proceedings 서문 등)를 모은 것이나 학회 측 공시 원문은 아니므로 정확한 값은 해당 학회 공지로 확인하십시오. "−"는 어느 출처에도 없는 학회입니다.
+약칭을 클릭하면 해당 학회 공식 사이트로 이동합니다 (마감일 기준 연도의 홈페이지). 약칭·학회명·분야·등급 어느 것으로든 검색할 수 있습니다. BK21플러스 IF가 "−"인 곳은 2018년 BK21 목록에 없는 학술대회입니다. 초록·논문 마감일은 ccfddl 기준 작성 시점(2026-12-14) 이후 다음 마감일이며, "(마감)"은 다음 일정이 아직 공지되지 않아 가장 최근 마감일을 보여주는 것입니다. Accept Rate는 아래 출처들 중 **가장 최근 연도의 값**이며, 괄호 안이 해당 연도와 출처입니다 — 출처 표시가 없으면 [Conference-Acceptance-Rate](https://github.com/lixin4ever/Conference-Acceptance-Rate) 공개 집계(장편 Long 논문 기준), "OA"는 [OpenAccept](https://openaccept.org/) 공개 집계, "PC"는 [Paper Copilot](https://papercopilot.com/) 공개 집계, "ACM"은 [ACM Digital Library](https://dl.acm.org/)가 proceedings에 공시한 값("누적"은 전 연도 합산)입니다. 공개 집계는 각 학회의 공식 발표(개회사·proceedings 서문 등)를 모은 것이나 학회 측 공시 원문은 아니므로 정확한 값은 해당 학회 공지로 확인하십시오. "−"는 어느 출처에도 없는 학회입니다.
 
 <div class="venue-table">
 <div class="vt-searchbar" style="display:flex;align-items:center;gap:10px;margin:16px 0 12px;padding:11px 16px;border:1.5px solid #E4E4E7;border-radius:12px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,0.05);transition:border-color .15s, box-shadow .15s">
@@ -41,7 +41,7 @@ pinned: true
 <div style="overflow-x:auto">
 <table>
 <thead><tr>
-<th data-s="t">약칭</th><th data-s="t">학술대회명</th><th data-s="t">분야</th><th data-s="n">KIISE 2024 등급</th><th data-s="n">BK21 인정IF</th><th data-s="n">초록 마감</th><th data-s="n">논문 마감</th><th data-s="n">Accept율</th>
+<th data-s="t">약칭</th><th data-s="t">학술대회명</th><th data-s="t">분야</th><th data-s="n">한국정보과학회 (2024)</th><th data-s="n">BK21플러스 IF (2018)</th><th data-s="n">초록 마감</th><th data-s="n">논문 마감</th><th data-s="n">Accept Rate</th>
 </tr></thead>
 <tbody>
 <tr><td><a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener"><strong>AAAI</strong></a></td><td>AAAI Conference on Artificial Intelligence</td><td>AI · ML</td><td data-v="2">최우수</td><td data-v="4">4</td><td data-v="20260721">2026-07-21 (마감)</td><td data-v="20260728">2026-07-28 (마감)</td><td data-v="17.6">17.6% ('26, OA)</td></tr>
