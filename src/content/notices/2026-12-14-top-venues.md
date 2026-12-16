@@ -15,8 +15,6 @@ pinned: true
 
 ## Q1 저널 확인 사이트
 
-저널은 종수가 많고 지표가 수시로 바뀌므로 표 대신 아래 사이트에서 직접 확인하십시오.
-
 - **Q1 여부·분야 백분위 확인**
   - [S2Journal — JCR 분야별 랭킹 검색](https://s2journal.bwise.kr/jcr/jcrCategoryRankingPage.do) — 학교 구독. JCR(Impact Factor) 기준 백분위·Q 구분 확인
   - [Clarivate Journal Citation Reports](https://clarivate.com/academia-government/scientific-and-academic-research/research-funding-analytics/journal-citation-reports/) — 공식 JCR (학교 구독 필요)
@@ -361,3 +359,5 @@ document.querySelectorAll(".venue-table").forEach(function (box) {
 </script>
 
 ※ 이 페이지의 모든 수치는 공개 데이터(KIISE·BK21 공식 PDF, ccfddl)에서 수집한 실측값이며, "−"는 공개 데이터로 확인할 수 없는 값입니다. 마감일과 지표는 수집 시점(2026-12-14) 기준이므로 투고 전 공식 홈페이지에서 최신 값을 확인하세요.
+
+<p style="color:#DC2626">본 목록은 정확하지 않을 수 있으며, 불이익 발생 시 작성자는 어떠한 책임도 지지 않습니다.</p>
