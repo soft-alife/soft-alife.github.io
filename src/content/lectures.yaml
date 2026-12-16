@@ -70,3 +70,35 @@ lectures:
     titleEn: "Topics in Intelligent Systems"
     code: "A0002908"
     description: ""
+
+  - year: 2026
+    semester: "1학기"
+    level: "학부"
+    title: "SW융합캡스톤디자인Ⅰ"
+    titleEn: "Software Convergence Capstone Design I"
+    code: ""
+    description: ""
+
+  - year: 2026
+    semester: "1학기"
+    level: "학부"
+    title: "컴퓨터구조"
+    titleEn: "Computer Architecture"
+    code: ""
+    description: ""
+
+  - year: 2026
+    semester: "1학기"
+    level: "학부"
+    title: "화일처리및응용"
+    titleEn: "File Processing and Applications"
+    code: ""
+    description: ""
+
+  - year: 2026
+    semester: "1학기"
+    level: "학부"
+    title: "알고리즘"
+    titleEn: "Algorithms"
+    code: ""
+    description: ""
