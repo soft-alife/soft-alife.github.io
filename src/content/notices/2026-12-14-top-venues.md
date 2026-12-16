@@ -13,16 +13,13 @@ pinned: true
 - **BK21플러스 IF**: BK21 플러스 사업 CS 분야 우수국제학술대회 목록 (2018.3, 인정IF 1~4점. Short 논문 1점 차감, Spotlight 2점 차감, 워크숍·포스터 미부여. 2018년 이후 공식 개정판이 없어 참고용)
 - **학술대회 마감일**: [ccfddl (ccf-deadlines)](https://ccfddl.com/) 공개 데이터 (2026-12-14 수집). 작성 시점 기준 다음 마감일을 보여주고, 다음 일정이 아직 공지되지 않은 학회는 "−"로 표시. 시간대(AoE/UTC 등)는 학회마다 다르므로 투고 전 공식 홈페이지에서 확인 필요
 
-## Q1 저널·게재율 확인 사이트
+## Q1 저널 확인 사이트
 
 저널은 종수가 많고 지표가 수시로 바뀌므로 표 대신 아래 사이트에서 직접 확인하십시오.
 
 - **Q1 여부·분야 백분위 확인**
   - [S2Journal — JCR 분야별 랭킹 검색](https://s2journal.bwise.kr/jcr/jcrCategoryRankingPage.do) — 학교 구독. JCR(Impact Factor) 기준 백분위·Q 구분 확인
   - [Clarivate Journal Citation Reports](https://clarivate.com/academia-government/scientific-and-academic-research/research-funding-analytics/journal-citation-reports/) — 공식 JCR (학교 구독 필요)
-- **심사 기간 확인**
-  - [LetPub 저널 검색](https://www.letpub.com/index.php?page=journalapp) — 이용자 투고 경험 기반 심사 기간 통계 (비공식)
-  - [SciRev](https://scirev.org/) — 연구자 투고 경험 기반 심사 기간(1차 결정까지 걸린 기간 등) 통계 (비공식)
 
 <div id="panel-conf">
 
