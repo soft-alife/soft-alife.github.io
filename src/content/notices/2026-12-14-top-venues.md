@@ -28,7 +28,7 @@ pinned: true
 
 <div id="panel-conf">
 
-## 탑티어 학술대회 (한국정보과학회 2024 전체 목록)
+## 탑티어 학술대회
 
 <div class="venue-table">
 <div class="vt-searchbar" style="display:flex;align-items:center;gap:10px;margin:16px 0 12px;padding:11px 16px;border:1.5px solid #E4E4E7;border-radius:12px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,0.05);transition:border-color .15s, box-shadow .15s">
