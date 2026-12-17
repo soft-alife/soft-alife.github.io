@@ -30,45 +30,10 @@ const dict = {
 
 const T = dict[lang];
 // 진행중 과제를 항상 맨 위에 (같은 상태끼리는 yaml 순서 유지)
-const sortedProjects = [...loadProjects()].sort((a, b) =>
+// 과제명·설명 등은 공식 한국어 명칭이므로 영어 페이지에서도 원문 그대로 표시 (논문·특허와 동일 원칙)
+const projects = [...loadProjects()].sort((a, b) =>
   a.status === b.status ? 0 : a.status === "ongoing" ? -1 : 1,
 );
-
-// 영어 페이지: 기관·부처·역할 표시명 번역 (데이터 값은 한국어 원본 유지)
-const AGENCY_EN: Record<string, string> = {
-  "한국연구재단": "National Research Foundation of Korea (NRF)",
-  "과학기술정보통신부": "Ministry of Science and ICT (MSIT)",
-  "교육부": "Ministry of Education",
-  "산업통상자원부": "Ministry of Trade, Industry and Energy (MOTIE)",
-  "산업통상부": "Ministry of Trade, Industry and Energy (MOTIE)",
-  "정보통신기획평가원(IITP)": "Institute of Information & Communications Technology Planning & Evaluation (IITP)",
-  "한국산업기술진흥원(KIAT)": "Korea Institute for Advancement of Technology (KIAT)",
-  "한국지능정보사회진흥원(NIA)": "National Information Society Agency (NIA)",
-  "한국과학창의재단": "Korea Foundation for the Advancement of Science and Creativity (KOFAC)",
-  "한국콘텐츠진흥원": "Korea Creative Content Agency (KOCCA)",
-  "중소기업청": "Small and Medium Business Administration",
-  "부산광역시교육청": "Busan Metropolitan City Office of Education",
-  "부산산업과학혁신원(BISTEP)": "Busan Institute of S&T Evaluation and Planning (BISTEP)",
-  "부산테크노파크": "Busan Technopark",
-  "㈜심스텍": "SIMSTEC Co., Ltd.",
-  "㈜에스제이베스텍": "SJ Bestech Co., Ltd.",
-};
-const ROLE_EN: Record<string, string> = {
-  "연구책임자": "Principal Investigator",
-  "공동연구": "Co-Investigator",
-};
-const projects =
-  lang === "en"
-    ? sortedProjects.map((p) => ({
-        ...p,
-        title: p.titleEn || p.title,
-        description: p.descriptionEn || p.description,
-        keywords: p.keywordsEn.length > 0 ? p.keywordsEn : p.keywords,
-        funding: AGENCY_EN[p.funding] ?? p.funding,
-        ministry: AGENCY_EN[p.ministry] ?? p.ministry,
-        role: ROLE_EN[p.role] ?? p.role,
-      }))
-    : sortedProjects;
 
 const filterLabels =
   lang === "en"

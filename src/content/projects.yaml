@@ -6,7 +6,7 @@
 
 projects:
   - title: "그래디언트 부스팅 기반 AI 주문 예측 시스템 개발"
-    titleEn: "Development of a Gradient Boosting-Based AI Order Forecasting System"
+    titleEn: ""
     status: "completed"
     period: "2026.08 - 2026.11"
     funding: "한국산업기술진흥원(KIAT)"
@@ -14,12 +14,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["그래디언트 부스팅", "AI 주문 예측"]
-    keywordsEn: ["Gradient Boosting", "AI Order Forecasting"]
     description: "산학융합R&D프로그램"
-    descriptionEn: "Industry-Academia Convergence R&D Program"
 
   - title: "AI 최고급 신진연구자 지원사업"
-    titleEn: "AI Star Fellowship (Top-Tier Early-Career AI Researcher Program)"
+    titleEn: ""
     status: "ongoing"
     period: "2026.07 - 2031.12"
     funding: "정보통신기획평가원(IITP)"
@@ -27,13 +25,11 @@ projects:
     role: "공동연구"
     pi: ""
     keywords: ["생성형 AI", "AnyType 데이터", "AI 유닛"]
-    keywordsEn: ["Generative AI", "AnyType Data", "AI Unit"]
     description: "AI최고급신진연구자지원사업"
-    descriptionEn: "AI Star Fellowship Program"
     badge: "IITP"
 
   - title: "CNMV를 활용한 AI최적화알고리즘 기반 해양탄소배출 예측 시스템"
-    titleEn: "AI Optimization Algorithm-Based Marine Carbon Emission Prediction System Using CNMV"
+    titleEn: ""
     status: "completed"
     period: "2025.09 - 2026.02"
     funding: "한국산업기술진흥원(KIAT)"
@@ -41,12 +37,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["AI 최적화", "해양탄소배출 예측"]
-    keywordsEn: ["AI Optimization", "Marine Carbon Emission Prediction"]
     description: "지역혁신클러스터육성사업"
-    descriptionEn: "Regional Innovation Cluster Development Program"
 
   - title: "인간-로봇 상호작용을 위한 월드모델 기반 상황인지를 통한 다중 로봇 제어 시스템 연구"
-    titleEn: "Multi-Robot Control via World Model-Based Situation Awareness for Human-Robot Interaction"
+    titleEn: ""
     status: "completed"
     period: "2025.08 - 2026.02"
     funding: "교육부"
@@ -54,12 +48,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["월드모델", "다중 로봇 제어", "HRI"]
-    keywordsEn: ["World Model", "Multi-Robot Control", "HRI"]
     description: "글로컬대학30"
-    descriptionEn: "Glocal University 30 Project"
 
   - title: "2025 지역대학연계 심화코딩 운영사업"
-    titleEn: "2025 Advanced Coding Education Program with Regional Universities"
+    titleEn: ""
     status: "completed"
     period: "2025.10 - 2025.12"
     funding: "부산광역시교육청"
@@ -67,12 +59,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["코딩 교육"]
-    keywordsEn: ["Coding Education"]
     description: "교육용역사업"
-    descriptionEn: "Education Service Program"
 
   - title: "디지털트윈 기반 도시 재난 대응 통합 시뮬레이션 시스템 개발"
-    titleEn: "Development of a Digital Twin-Based Integrated Urban Disaster Response Simulation System"
+    titleEn: ""
     status: "completed"
     period: "2025.04 - 2026.03"
     funding: "교육부"
@@ -80,12 +70,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["디지털트윈", "재난 대응 시뮬레이션"]
-    keywordsEn: ["Digital Twin", "Disaster Response Simulation"]
     description: "글로컬대학30"
-    descriptionEn: "Glocal University 30 Project"
 
   - title: "2025 부산광역시 디지털역량강화 사업"
-    titleEn: "2025 Busan Digital Competency Enhancement Program"
+    titleEn: ""
     status: "completed"
     period: "2025.03 - 2025.12"
     funding: "한국지능정보사회진흥원(NIA)"
@@ -93,12 +81,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["디지털 역량 교육"]
-    keywordsEn: ["Digital Literacy Education"]
     description: "디지털 역량강화사업"
-    descriptionEn: "Digital Competency Enhancement Program"
 
   - title: "사격 실력 향상을 위한 메타버스 기반 딥러닝 훈련 시스템 개발"
-    titleEn: "Development of a Metaverse-Based Deep Learning Training System for Shooting Skill Improvement"
+    titleEn: ""
     status: "completed"
     period: "2024.03 - 2024.11"
     funding: "정보통신기획평가원(IITP)"
@@ -106,12 +92,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["메타버스", "딥러닝"]
-    keywordsEn: ["Metaverse", "Deep Learning"]
     description: "SW중심대학사업"
-    descriptionEn: "Software-Centered University Program"
 
   - title: "인간-로봇 상호작용을 위한 휴먼케어 로봇 인공지능 기술 개발"
-    titleEn: "Development of AI Technology for Human-Care Robots in Human-Robot Interaction"
+    titleEn: ""
     status: "completed"
     period: "2023.06 - 2023.11"
     funding: "부산테크노파크"
@@ -119,12 +103,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["휴먼케어 로봇", "HRI"]
-    keywordsEn: ["Human-Care Robot", "HRI"]
     description: "2023년 대학R&D 씨앗기획사업"
-    descriptionEn: "2023 University R&D Seed Planning Program"
 
   - title: "2023 부산광역시 디지털역량강화 사업"
-    titleEn: "2023 Busan Digital Competency Enhancement Program"
+    titleEn: ""
     status: "completed"
     period: "2023.04 - 2023.12"
     funding: "한국지능정보사회진흥원(NIA)"
@@ -132,12 +114,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["디지털 역량 교육"]
-    keywordsEn: ["Digital Literacy Education"]
     description: "디지털 역량강화사업"
-    descriptionEn: "Digital Competency Enhancement Program"
 
   - title: "빅데이터 기반 이력서 직무경험 수집 및 큐레이션 모델 개발"
-    titleEn: "Big Data-Based Collection and Curation Model for Resume Job Experience"
+    titleEn: ""
     status: "completed"
     period: "2023.03 - 2023.11"
     funding: "정보통신기획평가원(IITP)"
@@ -145,12 +125,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["빅데이터", "큐레이션"]
-    keywordsEn: ["Big Data", "Curation"]
     description: "SW중심대학사업"
-    descriptionEn: "Software-Centered University Program"
 
   - title: "사용자 의도인식을 위한 거울 신경 체계 기반 뉴로-로보틱스 시스템 개발"
-    titleEn: "Mirror Neuron System-Based Neuro-Robotics System for User Intention Recognition"
+    titleEn: ""
     status: "completed"
     period: "2022.03 - 2025.02"
     funding: "한국연구재단"
@@ -158,14 +136,12 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["뉴로-로보틱스", "BCI", "의도인식"]
-    keywordsEn: ["Neuro-Robotics", "BCI", "Intention Recognition"]
     description: "이공분야기초연구사업"
-    descriptionEn: "Basic Science Research Program"
     national: true
     url: "https://www.ntis.go.kr/ThSearchTotalList.do?searchWord=%EC%82%AC%EC%9A%A9%EC%9E%90%20%EC%9D%98%EB%8F%84%EC%9D%B8%EC%8B%9D%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EA%B1%B0%EC%9A%B8%20%EC%8B%A0%EA%B2%BD%20%EC%B2%B4%EA%B3%84%20%EA%B8%B0%EB%B0%98%20%EB%89%B4%EB%A1%9C-%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EA%B0%9C%EB%B0%9C%20%EB%B0%95%EC%8A%B9%EB%AF%BC"
 
   - title: "소상공인 상생을 위한 개별 소유형 웹/앱 쇼핑몰 개발"
-    titleEn: "Individually Owned Web/App Shopping Malls for Small Business Coexistence"
+    titleEn: ""
     status: "completed"
     period: "2022.04 - 2022.11"
     funding: "부산산업과학혁신원(BISTEP)"
@@ -173,12 +149,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["웹/앱 개발"]
-    keywordsEn: ["Web/App Development"]
     description: "시민참여형서비스 R&D 지원사업"
-    descriptionEn: "Citizen-Participatory Service R&D Support Program"
 
   - title: "지능형 3차원 좌표 인식을 통한 홈 트레이닝 자세 인지 시스템"
-    titleEn: "Home Training Posture Recognition System via Intelligent 3D Coordinate Recognition"
+    titleEn: ""
     status: "completed"
     period: "2022.03 - 2022.11"
     funding: "정보통신기획평가원(IITP)"
@@ -186,12 +160,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["3D 좌표 인식", "자세 추정"]
-    keywordsEn: ["3D Coordinate Recognition", "Pose Estimation"]
     description: "SW중심대학사업"
-    descriptionEn: "Software-Centered University Program"
 
   - title: "AI기술을 접목한 리얼타임 엔진 기반의 버츄얼 휴먼(아이돌)을 활용한 메타버스 실감 콘서트 프로젝트"
-    titleEn: "Metaverse Immersive Concert Project with an AI-Powered Real-Time Engine-Based Virtual Human (Idol)"
+    titleEn: ""
     status: "completed"
     period: "2021.06 - 2021.12"
     funding: "한국콘텐츠진흥원"
@@ -199,12 +171,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["메타버스", "버츄얼 휴먼"]
-    keywordsEn: ["Metaverse", "Virtual Human"]
     description: "인공지능 연계 콘텐츠 창의인재 양성사업"
-    descriptionEn: "AI-Linked Content Creative Talent Development Program"
 
   - title: "Convolutional LSTM을 이용한 사거리 교통체증 예측 시스템에 관한 연구"
-    titleEn: "A Study on Intersection Traffic Congestion Prediction Using Convolutional LSTM"
+    titleEn: ""
     status: "completed"
     period: "2021.06 - 2021.11"
     funding: "한국과학창의재단"
@@ -212,12 +182,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["ConvLSTM", "교통체증 예측"]
-    keywordsEn: ["ConvLSTM", "Traffic Congestion Prediction"]
     description: "학부생연구프로그램(URP) 지원사업"
-    descriptionEn: "Undergraduate Research Program (URP)"
 
   - title: "교육콘텐츠 생성 및 인공지능 분석 툴 개발"
-    titleEn: "Development of Educational Content Generation and AI Analysis Tools"
+    titleEn: ""
     status: "completed"
     period: "2021.03 - 2021.11"
     funding: "정보통신기획평가원(IITP)"
@@ -225,12 +193,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["교육콘텐츠", "AI 분석"]
-    keywordsEn: ["Educational Content", "AI Analytics"]
     description: "SW중심대학사업"
-    descriptionEn: "Software-Centered University Program"
 
   - title: "예약솔루션 기반 마이크로 인플루언서 매칭플랫폼 개발"
-    titleEn: "Reservation Solution-Based Micro-Influencer Matching Platform"
+    titleEn: ""
     status: "completed"
     period: "2020.07 - 2020.12"
     funding: "한국연구재단"
@@ -238,12 +204,10 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["매칭 플랫폼"]
-    keywordsEn: ["Matching Platform"]
     description: "LINC+ 육성사업"
-    descriptionEn: "LINC+ Program"
 
   - title: "뇌간 의사소통을 위한 뇌-컴퓨터 인터페이스 기반 휴먼증강 시스템 개발"
-    titleEn: "Brain-Computer Interface-Based Human Augmentation System for Brain-to-Brain Communication"
+    titleEn: ""
     status: "completed"
     period: "2019.06 - 2019.09"
     funding: "한국연구재단"
@@ -251,14 +215,12 @@ projects:
     role: "연구책임자"
     pi: "박승민"
     keywords: ["BCI", "휴먼증강"]
-    keywordsEn: ["BCI", "Human Augmentation"]
     description: "이공분야기초연구사업"
-    descriptionEn: "Basic Science Research Program"
     national: true
     url: "https://www.ntis.go.kr/ThSearchTotalList.do?searchWord=%EB%87%8C%EA%B0%84%20%EC%9D%98%EC%82%AC%EC%86%8C%ED%86%B5%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%87%8C-%EC%BB%B4%ED%93%A8%ED%84%B0%20%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%20%EA%B8%B0%EB%B0%98%20%ED%9C%B4%EB%A8%BC%EC%A6%9D%EA%B0%95%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EA%B0%9C%EB%B0%9C%20%EB%B0%95%EC%8A%B9%EB%AF%BC"
 
   - title: "멀티 스케일 뇌 운동 메커니즘 규명을 통한 고성능 BCI 시스템 개발"
-    titleEn: "High-Performance BCI System through Elucidation of Multi-Scale Brain Motor Mechanisms"
+    titleEn: ""
     status: "completed"
     period: "2018.03 - 2019.02"
     funding: "한국연구재단"
@@ -266,14 +228,12 @@ projects:
     role: ""
     pi: ""
     keywords: ["BCI", "뇌 운동 메커니즘"]
-    keywordsEn: ["BCI", "Brain Motor Mechanisms"]
     description: "이공분야기초연구사업"
-    descriptionEn: "Basic Science Research Program"
     national: true
     url: "https://www.ntis.go.kr/ThSearchTotalList.do?searchWord=%EB%A9%80%ED%8B%B0%20%EC%8A%A4%EC%BC%80%EC%9D%BC%20%EB%87%8C%20%EC%9A%B4%EB%8F%99%20%EB%A9%94%EC%BB%A4%EB%8B%88%EC%A6%98%20%EA%B7%9C%EB%AA%85%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EA%B3%A0%EC%84%B1%EB%8A%A5%20BCI%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EA%B0%9C%EB%B0%9C%20%EB%B0%95%EC%8A%B9%EB%AF%BC"
 
   - title: "(RCMS) 신발갑피 열용융 접착재봉(Fuse Sewing) 공정용 로봇시스템 개발"
-    titleEn: "(RCMS) Robot System for Hot-Melt Adhesive Fuse Sewing of Shoe Uppers"
+    titleEn: ""
     status: "completed"
     period: "2016.09 - 2019.04"
     funding: "산업통상자원부"
@@ -281,12 +241,10 @@ projects:
     role: ""
     pi: ""
     keywords: ["로봇시스템", "공정 자동화"]
-    keywordsEn: ["Robot System", "Process Automation"]
     description: "산업핵심기술개발사업"
-    descriptionEn: "Industrial Core Technology Development Program"
 
   - title: "PC기반 지능형 생태 수질 감시 시스템 개발"
-    titleEn: "PC-Based Intelligent Ecological Water Quality Monitoring System"
+    titleEn: ""
     status: "completed"
     period: "2012.06 - 2013.04"
     funding: "중소기업청"
@@ -294,14 +252,12 @@ projects:
     role: ""
     pi: ""
     keywords: ["수질 감시", "지능시스템"]
-    keywordsEn: ["Water Quality Monitoring", "Intelligent Systems"]
     description: "산학연공동기술개발지원사업"
-    descriptionEn: "Industry-Academia-Research Joint Technology Development Program"
     national: true
     url: "https://www.ntis.go.kr/ThSearchTotalList.do?searchWord=PC%EA%B8%B0%EB%B0%98%20%EC%A7%80%EB%8A%A5%ED%98%95%20%EC%83%9D%ED%83%9C%20%EC%88%98%EC%A7%88%20%EA%B0%90%EC%8B%9C%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EA%B0%9C%EB%B0%9C%20%EB%B0%95%EC%8A%B9%EB%AF%BC"
 
   - title: "인터넷 기반의 녹색경관(분수, 생태연못 외) 통합제어시스템 개발"
-    titleEn: "Internet-Based Integrated Control System for Green Landscapes (Fountains, Ecological Ponds, etc.)"
+    titleEn: ""
     status: "completed"
     period: "2011.06 - 2012.05"
     funding: "중소기업청"
@@ -309,12 +265,10 @@ projects:
     role: ""
     pi: ""
     keywords: ["통합제어시스템"]
-    keywordsEn: ["Integrated Control System"]
     description: "산학연공동기술개발지원사업"
-    descriptionEn: "Industry-Academia-Research Joint Technology Development Program"
 
   - title: "GPIB를 이용한 범용 인터페이스 시스템 개발"
-    titleEn: "General-Purpose Interface System Using GPIB"
+    titleEn: ""
     status: "completed"
     period: "2010.09 - 2011.08"
     funding: "㈜심스텍"
@@ -322,12 +276,10 @@ projects:
     role: ""
     pi: ""
     keywords: ["GPIB", "인터페이스"]
-    keywordsEn: ["GPIB", "Interface"]
     description: "산업체연구용역사업"
-    descriptionEn: "Industry-Commissioned Research Project"
 
   - title: "음악적 표현 최적화를 위한 음원 분석 시스템 개발"
-    titleEn: "Music Analysis System for Optimizing Musical Expression"
+    titleEn: ""
     status: "completed"
     period: "2010.09 - 2011.05"
     funding: "㈜에스제이베스텍"
@@ -335,12 +287,10 @@ projects:
     role: ""
     pi: ""
     keywords: ["음원 분석"]
-    keywordsEn: ["Music Analysis"]
     description: "산업체연구용역사업"
-    descriptionEn: "Industry-Commissioned Research Project"
 
   - title: "인간-로봇 상호작용 기반 멀티 모달 뉴로 로봇 프레임워크 개발"
-    titleEn: "Multimodal Neuro-Robot Framework Based on Human-Robot Interaction"
+    titleEn: ""
     status: "completed"
     period: "2010.09 - 2013.05"
     funding: "한국연구재단"
@@ -348,14 +298,12 @@ projects:
     role: ""
     pi: ""
     keywords: ["뉴로 로봇", "HRI"]
-    keywordsEn: ["Neuro-Robot", "HRI"]
     description: "중견연구자지원사업(도약연구)"
-    descriptionEn: "Mid-Career Researcher Program (Leap Research)"
     national: true
     url: "https://www.ntis.go.kr/ThSearchTotalList.do?searchWord=%EC%9D%B8%EA%B0%84%20%EB%A1%9C%EB%B4%87%20%EC%83%81%ED%98%B8%EC%9E%91%EC%9A%A9%20%EA%B8%B0%EB%B0%98%20%EB%A9%80%ED%8B%B0%20%EB%B0%95%EC%8A%B9%EB%AF%BC"
 
   - title: "건강한 정서 자아를 위한 지능형 분수 시스템 연구"
-    titleEn: "Intelligent Fountain System for Healthy Emotional Well-Being"
+    titleEn: ""
     status: "completed"
     period: "2010.06 - 2011.05"
     funding: "중소기업청"
@@ -363,12 +311,10 @@ projects:
     role: ""
     pi: ""
     keywords: ["지능형 분수 시스템"]
-    keywordsEn: ["Intelligent Fountain System"]
     description: "산학연공동기술개발지원사업"
-    descriptionEn: "Industry-Academia-Research Joint Technology Development Program"
 
   - title: "저전력 멀티미디어 기술 연구인력 양성사업팀"
-    titleEn: "Research Personnel Training Team for Low-Power Multimedia Technology"
+    titleEn: ""
     status: "completed"
     period: "2010.03 - 2013.02"
     funding: "한국연구재단"
@@ -376,12 +322,10 @@ projects:
     role: ""
     pi: ""
     keywords: ["연구인력 양성"]
-    keywordsEn: ["Research Personnel Training"]
     description: "BK21"
-    descriptionEn: "BK21 Program"
 
   - title: "센서융합기술 기반 정신장애자 정서메커니즘 규명 및 정서재활시스템 개발"
-    titleEn: "Sensor Fusion-Based Elucidation of Emotional Mechanisms and Emotion Rehabilitation System for Mental Disorders"
+    titleEn: ""
     status: "completed"
     period: "2010.03 - 2011.08"
     funding: "한국연구재단"
@@ -389,12 +333,10 @@ projects:
     role: ""
     pi: ""
     keywords: ["센서융합", "정서재활"]
-    keywordsEn: ["Sensor Fusion", "Emotion Rehabilitation"]
     description: "중견연구자지원사업(핵심연구)"
-    descriptionEn: "Mid-Career Researcher Program (Core Research)"
 
   - title: "지능형 감시 로봇의 자기위치인식 및 최적경로추정 기술개발"
-    titleEn: "Self-Localization and Optimal Path Estimation for Intelligent Surveillance Robots"
+    titleEn: ""
     status: "completed"
     period: "2010.03 - 2010.05"
     funding: "중소기업청"
@@ -402,6 +344,4 @@ projects:
     role: ""
     pi: ""
     keywords: ["자기위치인식", "경로추정"]
-    keywordsEn: ["Self-Localization", "Path Estimation"]
     description: "산학연공동기술개발지원사업"
-    descriptionEn: "Industry-Academia-Research Joint Technology Development Program"
