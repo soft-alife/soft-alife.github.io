@@ -1,11 +1,12 @@
 ---
 import NoticeDetailPage from "@/components/pages/NoticeDetailPage.astro";
 import { getCollection } from "astro:content";
+import { pickByLang, slugOf } from "@/lib/i18nContent";
 
 export async function getStaticPaths() {
   const notices = await getCollection("notices");
-  return notices.map((entry) => ({
-    params: { slug: entry.id.replace(/\.md$/, "") },
+  return pickByLang(notices, "en").map((entry) => ({
+    params: { slug: slugOf(entry.id) },
     props: { entry },
   }));
 }

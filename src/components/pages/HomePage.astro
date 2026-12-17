@@ -8,6 +8,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import HomeBanner from "@/components/sections/HomeBanner";
 import { getCollection } from "astro:content";
+import { pickByLang, slugOf } from "@/lib/i18nContent";
 import { loadMembers, loadSite, t } from "@/lib/content";
 
 interface Props {
@@ -128,7 +129,7 @@ const bannerSlides = site.banners
 
 // Fetch content collections
 // 고정(pinned) 기사를 먼저, 그다음 최신순
-const newsItems = (await getCollection("news"))
+const newsItems = pickByLang(await getCollection("news"), lang)
   .sort(
     (a, b) =>
       Number(b.data.pinned) - Number(a.data.pinned) ||
@@ -139,11 +140,11 @@ const newsItems = (await getCollection("news"))
     title: e.data.title,
     date: e.data.date,
     source: e.data.source,
-    href: e.data.link || `${prefix}/news/${e.id.replace(/\.md$/, "")}`,
+    href: e.data.link || `${prefix}/news/${slugOf(e.id)}`,
     external: e.data.link !== "",
   }));
 
-const notices = (await getCollection("notices"))
+const notices = pickByLang(await getCollection("notices"), lang)
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, 3);
 
@@ -151,6 +152,7 @@ const members = loadMembers().filter((m) => !m.graduated).slice(0, 4);
 const memberDisplayName = (m: typeof members[number]) =>
   lang === "en" ? (m.nameEn || m.name) : m.name;
 
+const CATEGORY_EN: Record<string, string> = { "모집": "Recruitment", "일반": "General", "학술": "Academic", "행사": "Event" };
 function formatDate(date: Date): string {
   return date.toISOString().split("T")[0];
 }
@@ -311,7 +313,7 @@ function formatDate(date: Date): string {
                     </p>
                   </div>
                   <span class="flex-shrink-0 inline-flex items-center px-2 py-0.5 bg-secondary text-secondary-foreground text-xs rounded-pill">
-                    {notice.data.category}
+                    {lang === "en" ? CATEGORY_EN[notice.data.category] ?? notice.data.category : notice.data.category}
                   </span>
                 </a>
               ))

@@ -9,6 +9,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageHeader from "@/components/layout/PageHeader.astro";
 import SaluvList from "@/components/sections/SaluvList";
 import { getCollection } from "astro:content";
+import { pickByLang, slugOf } from "@/lib/i18nContent";
 
 interface Props {
   lang: "ko" | "en";
@@ -47,12 +48,12 @@ const formatDate = (date: Date) => {
   return `${y}.${m}.${d}`;
 };
 
-const posts = (await getCollection("saluv"))
+const posts = pickByLang(await getCollection("saluv"), lang)
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .map((post) => ({
     title: post.data.title,
     date: formatDate(post.data.date),
-    href: `${prefix}/saluv/${post.id.replace(/\.md$/, "")}`,
+    href: `${prefix}/saluv/${slugOf(post.id)}`,
     thumbnail: post.data.photos[0] ?? "",
     count: post.data.photos.length,
     summary: post.data.summary,

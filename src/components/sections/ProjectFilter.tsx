@@ -17,11 +17,38 @@ interface Project {
   url: string; // 지정 시 NTIS 검색 링크보다 우선
 }
 
-interface Props {
-  projects: Project[];
+interface Labels {
+  all: string;
+  ongoingTab: string;
+  completedTab: string;
+  searchPlaceholder: string;
+  ongoing: string;
+  completed: string;
+  national: string;
+  funding: string;
+  ministry: string;
+  empty: string;
 }
 
-export default function ProjectFilter({ projects }: Props) {
+const DEFAULT_LABELS: Labels = {
+  all: "전체",
+  ongoingTab: "진행중인 과제",
+  completedTab: "완료된 과제",
+  searchPlaceholder: "검색",
+  ongoing: "진행중",
+  completed: "완료",
+  national: "국가연구과제",
+  funding: "지원기관",
+  ministry: "주무부처",
+  empty: "해당하는 과제가 없습니다.",
+};
+
+interface Props {
+  projects: Project[];
+  labels?: Labels;
+}
+
+export default function ProjectFilter({ projects, labels = DEFAULT_LABELS }: Props) {
   const [activeTab, setActiveTab] = useState<"all" | "ongoing" | "completed">("all");
   const [query, setQuery] = useState("");
 
@@ -38,9 +65,9 @@ export default function ProjectFilter({ projects }: Props) {
     );
 
   const tabs = [
-    { key: "all" as const, label: "전체" },
-    { key: "ongoing" as const, label: "진행중인 과제" },
-    { key: "completed" as const, label: "완료된 과제" },
+    { key: "all" as const, label: labels.all },
+    { key: "ongoing" as const, label: labels.ongoingTab },
+    { key: "completed" as const, label: labels.completedTab },
   ];
 
   return (
@@ -64,7 +91,7 @@ export default function ProjectFilter({ projects }: Props) {
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="검색"
+          placeholder={labels.searchPlaceholder}
           className="w-full sm:w-[240px] sm:ml-auto px-4 py-2 text-[13px] border border-[#E4E4E7] rounded-lg bg-white text-[#0A0A0A] placeholder:text-[#A1A1AA] focus:outline-none focus:border-[#A1A1AA] transition-colors"
         />
       </div>
@@ -108,16 +135,16 @@ export default function ProjectFilter({ projects }: Props) {
               </span>
               {project.status === "ongoing" ? (
                 <span className="inline-block bg-emerald-50 text-emerald-600 text-[11px] font-medium rounded-full px-2.5 py-[2px]">
-                  진행중
+                  {labels.ongoing}
                 </span>
               ) : (
                 <span className="inline-block bg-[#F5F5F5] text-[#71717A] text-[11px] font-medium rounded-full px-2.5 py-[2px]">
-                  완료
+                  {labels.completed}
                 </span>
               )}
               {project.national && (
                 <span className="inline-block bg-[#FEF3C7] text-[#92400E] text-[11px] font-medium rounded-full px-2.5 py-[2px]">
-                  국가연구과제
+                  {labels.national}
                 </span>
               )}
               {project.badge && (
@@ -140,8 +167,8 @@ export default function ProjectFilter({ projects }: Props) {
             {/* Funding + Ministry */}
             <p className="text-[13px] text-[#71717A] mb-2">
               {[
-                project.funding ? `지원기관 : ${project.funding}` : "",
-                project.ministry ? `주무부처 : ${project.ministry}` : "",
+                project.funding ? `${labels.funding} : ${project.funding}` : "",
+                project.ministry ? `${labels.ministry} : ${project.ministry}` : "",
               ]
                 .filter(Boolean)
                 .join(", ")}
@@ -177,7 +204,7 @@ export default function ProjectFilter({ projects }: Props) {
 
         {filtered.length === 0 && (
           <p className="text-[13px] text-[#A1A1AA] py-8 text-center">
-            해당하는 과제가 없습니다.
+            {labels.empty}
           </p>
         )}
       </div>

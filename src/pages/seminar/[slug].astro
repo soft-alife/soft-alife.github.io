@@ -1,11 +1,12 @@
 ---
 import SeminarDetailPage from "@/components/pages/SeminarDetailPage.astro";
 import { getCollection } from "astro:content";
+import { pickByLang, slugOf } from "@/lib/i18nContent";
 
 export async function getStaticPaths() {
   const seminars = await getCollection("seminars");
-  return seminars.map((entry) => ({
-    params: { slug: entry.id.replace(/\.md$/, "") },
+  return pickByLang(seminars, "ko").map((entry) => ({
+    params: { slug: slugOf(entry.id) },
     props: { entry },
   }));
 }

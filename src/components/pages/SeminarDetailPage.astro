@@ -5,6 +5,7 @@
  */
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { getCollection, render, type CollectionEntry } from "astro:content";
+import { pickByLang, slugOf } from "@/lib/i18nContent";
 
 interface Props {
   lang: "ko" | "en";
@@ -34,13 +35,14 @@ const dict = {
 const T = dict[lang];
 const { Content } = await render(entry);
 
-const allSeminars = await getCollection("seminars");
+const allSeminars = pickByLang(await getCollection("seminars"), lang);
 const related = allSeminars
-  .filter((s) => s.data.category === entry.data.category && s.id !== entry.id)
-  .map((s) => ({ ...s, slug: s.id.replace(/\.md$/, "") }))
+  .filter((s) => s.data.category === entry.data.category && slugOf(s.id) !== slugOf(entry.id))
+  .map((s) => ({ ...s, slug: slugOf(s.id) }))
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
   .slice(0, 2);
 
+const CATEGORY_EN: Record<string, string> = { "지능시스템": "Intelligent Systems", "인공생명": "Artificial Life", "기계학습": "Machine Learning", "최적화 이론": "Optimization Theory", "기타": "Others" };
 const formatDate = (date: Date) => {
   const y = date.getFullYear();
   const m = String(date.getMonth() + 1).padStart(2, "0");
@@ -84,7 +86,7 @@ const formatDate = (date: Date) => {
           </div>
           <div class="flex flex-wrap gap-1.5 mt-3">
             <span class="inline-block px-2.5 py-[3px] text-[11px] bg-secondary text-secondary-foreground rounded-full">
-              {entry.data.category}
+              {lang === "en" ? CATEGORY_EN[entry.data.category] ?? entry.data.category : entry.data.category}
             </span>
             {(entry.data.tags ?? []).map((tag: string) => (
               <span class="inline-block px-2.5 py-[3px] text-[11px] bg-secondary text-secondary-foreground rounded-full">

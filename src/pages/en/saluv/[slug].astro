@@ -1,11 +1,12 @@
 ---
 import SaluvDetailPage from "@/components/pages/SaluvDetailPage.astro";
 import { getCollection } from "astro:content";
+import { pickByLang, slugOf } from "@/lib/i18nContent";
 
 export async function getStaticPaths() {
   const entries = await getCollection("saluv");
-  return entries.map((entry) => ({
-    params: { slug: entry.id.replace(/\.md$/, "") },
+  return pickByLang(entries, "en").map((entry) => ({
+    params: { slug: slugOf(entry.id) },
     props: { entry },
   }));
 }

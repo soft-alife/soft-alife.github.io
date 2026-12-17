@@ -39,6 +39,7 @@ const formatDate = (date: Date) => {
   return `${y}.${m}.${d}`;
 };
 
+const CATEGORY_EN: Record<string, string> = { "모집": "Recruitment", "일반": "General", "학술": "Academic", "행사": "Event" };
 const categoryColors: Record<string, { bg: string; text: string }> = {
   "모집": { bg: "bg-[#DBEAFE]", text: "text-[#1E40AF]" },
   "일반": { bg: "bg-[#F5F5F5]", text: "text-[#52525B]" },
@@ -64,7 +65,7 @@ const colors = categoryColors[entry.data.category] ?? categoryColors["일반"];
       <div class="flex items-center gap-3">
         <h1 class="text-[24px] font-bold text-foreground">{entry.data.title}</h1>
         <span class={`inline-block px-2.5 py-[3px] text-[11px] rounded-full ${colors.bg} ${colors.text}`}>
-          {entry.data.category}
+          {lang === "en" ? CATEGORY_EN[entry.data.category] ?? entry.data.category : entry.data.category}
         </span>
       </div>
     </div>

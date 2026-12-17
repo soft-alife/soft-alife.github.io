@@ -90,7 +90,9 @@ export const ProjectSchema = z.object({
   role: z.string().default(""),
   pi: z.string().default(""),
   keywords: z.array(z.string()).default([]),
+  keywordsEn: z.array(z.string()).default([]), // 영어 페이지용 키워드 (없으면 keywords 표시)
   description: z.string().default(""),
+  descriptionEn: z.string().default(""), // 영어 페이지용 설명 (없으면 description 표시)
   national: z.boolean().default(false), // 국가연구과제 여부 (노란 배지 + NTIS 링크)
   badge: z.string().default(""), // 추가 노란 배지 문구 (예: "IITP"), 없으면 ""
   url: z.string().default(""), // 지정 시 NTIS 검색 링크보다 우선

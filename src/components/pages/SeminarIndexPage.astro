@@ -6,6 +6,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageHeader from "@/components/layout/PageHeader.astro";
 import SeminarFilter from "@/components/sections/SeminarFilter";
 import { getCollection } from "astro:content";
+import { pickByLang, slugOf } from "@/lib/i18nContent";
 
 interface Props {
   lang: "ko" | "en";
@@ -32,12 +33,12 @@ const dict = {
 
 const T = dict[lang];
 
-const allSeminars = await getCollection("seminars");
+const allSeminars = pickByLang(await getCollection("seminars"), lang);
 const sorted = allSeminars.sort(
   (a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime(),
 );
 const seminarsData = sorted.map((s) => ({
-  slug: s.id.replace(/\.md$/, ""),
+  slug: slugOf(s.id),
   title: s.data.title,
   date: s.data.date.toISOString(),
   presenter: s.data.presenter,
@@ -59,6 +60,15 @@ const seminarsData = sorted.map((s) => ({
   <div class="max-w-[1200px] mx-auto px-6 lg:px-[60px] py-[40px]">
     <p class="text-[14px] text-muted mb-8">{T.intro}</p>
 
-    <SeminarFilter client:load seminars={seminarsData} itemsPerPage={5} />
+    <SeminarFilter
+      client:load
+      seminars={seminarsData}
+      itemsPerPage={5}
+      prefix={lang === "en" ? "/en" : ""}
+      labels={lang === "en" ? { all: "All", empty: "No results found." } : { all: "전체", empty: "검색 결과가 없습니다." }}
+      categoryLabels={lang === "en"
+        ? { "지능시스템": "Intelligent Systems", "인공생명": "Artificial Life", "기계학습": "Machine Learning", "최적화 이론": "Optimization Theory", "기타": "Others" }
+        : {}}
+    />
   </div>
 </BaseLayout>

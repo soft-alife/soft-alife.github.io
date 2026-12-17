@@ -9,6 +9,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import PageHeader from "@/components/layout/PageHeader.astro";
 import PostList from "@/components/sections/PostList";
 import { getCollection } from "astro:content";
+import { pickByLang, slugOf } from "@/lib/i18nContent";
 
 interface Props {
   lang: "ko" | "en";
@@ -63,7 +64,7 @@ const formatDate = (date: Date) => {
   return `${y}.${m}.${d}`;
 };
 
-const entries = await getCollection(type);
+const entries = pickByLang(await getCollection(type), lang);
 const posts = entries
   .map((e) => ({
     title: e.data.title,
@@ -71,7 +72,7 @@ const posts = entries
     source:
       "source" in e.data ? e.data.source : (e.data as { author?: string }).author ?? "",
     link: e.data.link,
-    internalHref: e.data.link ? "" : `${prefix}/${type}/${e.id.replace(/\.md$/, "")}`,
+    internalHref: e.data.link ? "" : `${prefix}/${type}/${slugOf(e.id)}`,
     summary: e.data.summary,
   }))
   .sort((a, b) => b.date.localeCompare(a.date));

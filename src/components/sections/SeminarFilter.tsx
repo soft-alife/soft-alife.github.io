@@ -14,11 +14,20 @@ interface Seminar {
 interface Props {
   seminars: Seminar[];
   itemsPerPage?: number;
+  prefix?: string; // "/en" on the English pages
+  labels?: { all: string; empty: string };
+  categoryLabels?: Record<string, string>; // display-only translation of category values
 }
 
 const CATEGORIES = ["전체", "지능시스템", "인공생명", "기계학습", "최적화 이론", "기타"] as const;
 
-export default function SeminarFilter({ seminars, itemsPerPage = 5 }: Props) {
+export default function SeminarFilter({
+  seminars,
+  itemsPerPage = 5,
+  prefix = "",
+  labels = { all: "전체", empty: "검색 결과가 없습니다." },
+  categoryLabels = {},
+}: Props) {
   const [activeCategory, setActiveCategory] = useState<string>("전체");
   const [searchQuery, setSearchQuery] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
@@ -84,7 +93,7 @@ export default function SeminarFilter({ seminars, itemsPerPage = 5 }: Props) {
                   : "border border-[#E4E4E7] text-[#18181B] hover:bg-[#F5F5F5]"
               }`}
             >
-              {cat}
+              {cat === "전체" ? labels.all : categoryLabels[cat] ?? cat}
             </button>
           ))}
         </div>
@@ -117,7 +126,7 @@ export default function SeminarFilter({ seminars, itemsPerPage = 5 }: Props) {
       <div>
         {paginatedItems.length === 0 ? (
           <div className="text-center py-12 text-[#A1A1AA] text-[14px]">
-            검색 결과가 없습니다.
+            {labels.empty}
           </div>
         ) : (
           paginatedItems.map((seminar) => {
@@ -125,7 +134,7 @@ export default function SeminarFilter({ seminars, itemsPerPage = 5 }: Props) {
             return (
               <a
                 key={seminar.slug}
-                href={`/seminar/${seminar.slug}`}
+                href={`${prefix}/seminar/${seminar.slug}`}
                 className="flex items-start gap-5 py-5 border-b border-[#E4E4E7] hover:bg-[#FAFAFA] -mx-2 px-2 rounded transition-colors group overflow-hidden"
               >
                 {/* Date */}
@@ -149,7 +158,7 @@ export default function SeminarFilter({ seminars, itemsPerPage = 5 }: Props) {
                   </p>
                   <div className="flex flex-wrap gap-1.5 mt-2">
                     <span className="inline-block px-2 py-[2px] text-[10px] bg-[#F5F5F5] text-[#52525B] rounded-full">
-                      {seminar.category}
+                      {categoryLabels[seminar.category] ?? seminar.category}
                     </span>
                     {seminar.tags.map((tag) => (
                       <span

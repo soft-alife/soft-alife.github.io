@@ -24,6 +24,7 @@ interface Labels {
 }
 
 interface Props {
+  categoryLabels?: Record<string, string>; // display-only translation of category values
   notices: NoticeItem[]; // 고정 우선 + 최신순으로 정렬된 상태로 전달됨
   labels: Labels;
   prefix: string; // "" | "/en"
@@ -38,7 +39,7 @@ const categoryColors: Record<string, { bg: string; text: string }> = {
   "행사": { bg: "bg-[#D1FAE5]", text: "text-[#065F46]" },
 };
 
-export default function NoticeList({ notices, labels, prefix }: Props) {
+export default function NoticeList({ notices, labels, prefix, categoryLabels = {} }: Props) {
   const [query, setQuery] = useState("");
   const [page, setPage] = useState(1);
 
@@ -117,7 +118,7 @@ export default function NoticeList({ notices, labels, prefix }: Props) {
               <span
                 className={`flex-shrink-0 px-2.5 py-[3px] text-[11px] rounded-full whitespace-nowrap ${colors.bg} ${colors.text}`}
               >
-                {notice.category}
+                {categoryLabels[notice.category] ?? notice.category}
               </span>
             </a>
           );
