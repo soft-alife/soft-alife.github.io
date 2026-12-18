@@ -45,3 +45,13 @@ members:
     scholar: ''
     startYear: 2025
     graduated: false
+  - name: 오성택
+    nameEn: Seong-Taek Oh
+    role: M.S. Student
+    photo: /images/members/pasted-image-1797551903448.png
+    research: []
+    email: ''
+    github: ''
+    scholar: ''
+    startYear: 2019
+    graduated: true
