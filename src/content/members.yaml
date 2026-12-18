@@ -49,8 +49,10 @@ members:
     nameEn: Seong-Taek Oh
     role: M.S. Student
     photo: /images/members/pasted-image-1797551903448.png
-    research: []
-    email: ''
+    research:
+      - Multimodal Learning
+      - User Intent Recognition
+    email: runaka25ssh2l5@gmail.com
     github: ''
     scholar: ''
     startYear: 2025
